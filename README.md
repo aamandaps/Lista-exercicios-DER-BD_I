@@ -1,6 +1,6 @@
 # ╰┈➤  Lista com exercícios de modelagem de Banco de Dados - Visual Paradigm
 
-## Parte 1
+## Parte 1 - Introdução à Entidades e Atributos
 
 ### Exercício 01
 ####
@@ -123,7 +123,7 @@ aluno) que o aconselha nos cursos a que deve assistir.
 
 ---
 
-## Parte 2
+## Parte 2 - Generalização e Especialização
 ### Exercício 01
 
 Num aeroclube, estão inscritos pilotos, instrutores e alunos de pilotagens. Todos inscritos
