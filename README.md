@@ -315,4 +315,3 @@ quarto, {cód_médico, nome_ médico, fone_ médico}).
 
 ***
 
-## Parte 5
